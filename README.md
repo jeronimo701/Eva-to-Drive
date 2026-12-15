@@ -1,10 +1,10 @@
-# EvaFiles + Tele2Drive
+# Eva to Drive
 
 **Один личный диск в Telegram, два приложения.** Tele2Drive ведёт диск и общий индекс на Windows. EvaFiles открывает тот же диск на Android рядом с локальными папками. Файлы не качаются на телефон при синхронизации: сначала обновляется список, содержимое загружается по запросу.
 
 | Windows x64 | Android ARM64 |
 | --- | --- |
-| [Tele2Drive RU · демо-пререлиз](../../releases/tag/windows-v0.11.2-ru.7) | [EvaFiles · бета-пререлиз](../../releases/tag/android-v0.1.6-beta.1) |
+| [Eva to Drive · Windows ru.8](../../releases/tag/windows-v0.11.2-ru.8) | [EvaFiles · бета-пререлиз](../../releases/tag/android-v0.1.6-beta.1) |
 | [Установка и настройка](./WINDOWS.md) | [Установка и настройка](./ANDROID.md) |
 | Запись на диск, управление папками, импорт из выбранного чата | Две панели, локальные и сетевые папки, Telegram только для чтения |
 
