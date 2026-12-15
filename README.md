@@ -4,7 +4,7 @@
 
 | Windows x64 | Android ARM64 |
 | --- | --- |
-| [Tele2Drive RU · демо-пререлиз](../../releases/tag/windows-v0.11.2-ru.5) | [EvaFiles · бета-пререлиз](../../releases/tag/android-v0.1.6-beta.1) |
+| [Tele2Drive RU · демо-пререлиз](../../releases/tag/windows-v0.11.2-ru.7) | [EvaFiles · бета-пререлиз](../../releases/tag/android-v0.1.6-beta.1) |
 | [Установка и настройка](./WINDOWS.md) | [Установка и настройка](./ANDROID.md) |
 | Запись на диск, управление папками, импорт из выбранного чата | Две панели, локальные и сетевые папки, Telegram только для чтения |
 
