@@ -1,0 +1,7 @@
+{
+  "id": "app.evafiles.telegram",
+  "url": "https://github.com/jeronimo701/Eva-to-Drive",
+  "author": "jeronimo701",
+  "name": "EvaFiles · Telegram",
+  "additionalSettings": "{\"fallbackToOlderReleases\":true,\"includePrereleases\":true,\"filterReleaseTitlesByRegEx\":\"Android\",\"apkFilterRegEx\":\"^EvaFiles.*\\\\.apk$\"}"
+}

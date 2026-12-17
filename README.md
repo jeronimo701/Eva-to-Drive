@@ -1,10 +1,20 @@
+![Eva to Drive](docs/banner.svg)
+
 # Eva to Drive
+
+[**Скачать последние тестовые сборки**](https://github.com/jeronimo701/Eva-to-Drive/releases)
+
+[![Добавить в Obtainium](docs/add-to-obtainium.svg)](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.evafiles.telegram%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjeronimo701%252FEva-to-Drive%2522%252C%2522author%2522%253A%2522jeronimo701%2522%252C%2522name%2522%253A%2522EvaFiles%2520%25C2%25B7%2520Telegram%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522fallbackToOlderReleases%255C%2522%253Atrue%252C%255C%2522includePrereleases%255C%2522%253Atrue%252C%255C%2522filterReleaseTitlesByRegEx%255C%2522%253A%255C%2522Android%255C%2522%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EEvaFiles.%252A%255C%255C%255C%255C.apk%2524%255C%2522%257D%2522%257D)
+
+Тестовый Android-канал; Windows-выпуски исключены из проверки обновлений.
+
+Для автоматических обновлений установите [Obtainium](https://github.com/ImranR98/Obtainium/releases/latest), затем нажмите кнопку выше и подтвердите добавление приложения.
 
 **Один личный диск в Telegram, два приложения.** Tele2Drive ведёт диск и общий индекс на Windows. EvaFiles открывает тот же диск на Android рядом с локальными папками. Файлы не качаются на телефон при синхронизации: сначала обновляется список, содержимое загружается по запросу.
 
 | Windows x64 | Android ARM64 |
 | --- | --- |
-| [Eva to Drive · Windows ru.8](../../releases/tag/windows-v0.11.2-ru.8) | [EvaFiles · бета-пререлиз](../../releases/tag/android-v0.1.6-beta.1) |
+| [Последняя Windows-сборка](https://github.com/jeronimo701/Eva-to-Drive/releases?q=windows-) | [Последняя Android-сборка](https://github.com/jeronimo701/Eva-to-Drive/releases?q=android-) |
 | [Установка и настройка](./WINDOWS.md) | [Установка и настройка](./ANDROID.md) |
 | Запись на диск, управление папками, импорт из выбранного чата | Две панели, локальные и сетевые папки, Telegram только для чтения |
 
